@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BMI 计算器</string>
+
+    <!-- 主界面 -->
+    <string name="bmi_age">年龄</string>
+    <string name="bmi_gender">性别</string>
+    <string name="bmi_height">身高（厘米）</string>
+    <string name="bmi_weight">体重（公斤）</string>
+    <string name="bmi_btn">查看 BMI 报告</string>
+    <string name="bmi_result">您的 BMI 数值为</string>
+
+    <!-- 输入检查 -->
+    <string name="bmi_warning">请输入所有信息。</string>
+    <string name="age_warning">儿童 BMI 标准仅支持 6 至 18 岁。</string>
+
+    <!-- BMI 评价 -->
+    <string name="advice_light">您的体重偏轻。</string>
+    <string name="advice_average">您的体重在正常范围内。</string>
+    <string name="advice_heavy">您的体重偏重。</string>
+    <string name="advice_obese">您的体重属于肥胖范围。</string>
+
+    <!-- 严重警告 -->
+    <string name="warning_severe_underweight">警告\n严重体重不足</string>
+    <string name="warning_severe_overweight">警告\n严重超重</string>
+
+    <!-- 报告界面 -->
+    <string name="report_age">年龄：%1$d</string>
+    <string name="report_gender">性别：%1$s</string>
+    <string name="report_bmi">您的 BMI 数值为 %1$s</string>
+
+    <!-- 性别 -->
+    <string name="gender_male">男</string>
+    <string name="gender_female">女</string>
+
+    <string-array name="gender_options">
+        <item>@string/gender_male</item>
+        <item>@string/gender_female</item>
+    </string-array>
+
+    <!-- Options Menu -->
+    <string name="menu_english">英文</string>
+    <string name="menu_chinese">中文</string>
+    <string name="menu_about">关于</string>
+    <string name="about_message">增强版 BMI 计算器 - Assignment 03</string>
+
+    <!-- Context Menu -->
+    <string name="menu_copy_bmi">复制 BMI</string>
+    <string name="menu_share_result">分享结果</string>
+    <string name="copy_success">BMI 已复制到剪贴板。</string>
+
+    <!-- Assignment 04：AI 健康建议 -->
+    <string name="ai_title">AI 健康建议</string>
+    <string name="ai_initial">根据 BMI、年龄和性别生成一般性的健康生活建议。</string>
+    <string name="ai_loading">正在生成 AI 建议…</string>
+    <string name="ai_generate">生成 / 重新生成 AI 建议</string>
+    <string name="ai_failed">获取 AI 建议失败：%1$s，请重试。</string>
+    <string name="ai_disclaimer">AI 内容仅供一般健康科普参考，不构成医疗建议或诊断。</string>
+    <string name="ai_key_title">千问 API Key</string>
+    <string name="ai_key_hint">sk-...</string>
+    <string name="ai_key_description">请输入百炼北京地域按量付费 API Key，仅用于本次请求，不会在 App 中保存。</string>
+    <string name="ai_key_required">请输入 API Key。</string>
+<!-- Assignment 05：持久化资料与 BMI 历史 -->
+    <string name="view_bmi_history">查看 BMI 历史记录</string>
+    <string name="history_title">BMI 历史趋势</string>
+    <string name="history_subtitle">最近 30 天的 BMI 记录</string>
+    <string name="history_chart_description">最近 30 天 BMI 变化折线图</string>
+    <string name="history_empty">最近 30 天还没有 BMI 记录。</string>
+    <string name="history_records_count">最近 30 天共 %1$d 条记录</string>
+    <string name="history_demo_button">插入示例数据以预览趋势</string>
+    <string name="history_demo_notice">图表包含明确标记的“示例数据”，这些数据仅用于演示，并非真实测量结果。</string>
+    <string name="history_recent_records">最近记录</string>
+    <string name="history_record_line">%1$s    BMI：%2$.2f</string>
+    <string name="history_demo_tag">（示例）</string>
+    <string name="history_demo_inserted">已插入 %1$d 条示例记录；已有日期的数据未被覆盖。</string>
+    <string name="storage_error">本次测量保存失败，请重试。</string>
+    <string name="history_load_error">无法读取 BMI 历史，请返回后重试。</string>
+</resources>

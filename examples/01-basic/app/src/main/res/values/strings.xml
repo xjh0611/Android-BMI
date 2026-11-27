@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BMI Calculator</string>
+    <string name="bmi_age">Age</string>
+    <string name="bmi_gender">Gender</string>
+    <string name="bmi_height">Height (cm)</string>
+    <string name="bmi_weight">Weight (kg)</string>
+    <string name="bmi_btn">SEE BMI REPORT NOW</string>
+    <string name="bmi_warning">Enter valid values: age 6–120, height and weight greater than zero.</string>
+    <string name="advice_light">You are underweight.</string>
+    <string name="advice_average">You are in the normal range.</string>
+    <string name="advice_heavy">You are overweight.</string>
+    <string name="advice_obese">You are obese.</string>
+    <string name="warning_severe_underweight">WARNING\nSeverely Underweight</string>
+    <string name="warning_severe_overweight">WARNING\nSeverely Overweight</string>
+    <string name="report_age">Age: %1$d</string>
+    <string name="report_gender">Gender: %1$s</string>
+    <string name="report_bmi">Your BMI value is %1$s</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string-array name="gender_options">
+        <item>@string/gender_male</item>
+        <item>@string/gender_female</item>
+    </string-array>
+    <string name="report_title">BMI Report</string>
+    <string name="back">Back</string>
+</resources>
