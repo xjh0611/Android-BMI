@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="component_hub_title">Component examples</string>
+    <string name="component_open_recycler">Open RecyclerView example</string>
+    <string name="component_open_fragment">Open Fragment example</string>
+    <string name="component_open_permission">Check CAMERA permission</string>
+    <string name="component_start_service">Start short Service task</string>
+    <string name="component_send_broadcast">Send explicit internal broadcast</string>
+    <string name="component_refresh">Refresh saved demo status</string>
+    <string name="component_back">Back to BMI</string>
+    <string name="component_none">No result yet</string>
+    <string name="component_service_started">Service started. Tap Refresh after it completes.</string>
+    <string name="component_broadcast_sent">Broadcast sent. Tap Refresh after the receiver handles it.</string>
+    <string name="component_status">Last Service result: %1$s\n\nLast broadcast: %2$s</string>
+    <string name="component_receiver_result">Receiver got: %1$s</string>
+    <string name="component_recycler_title">RecyclerView demo</string>
+    <string name="component_recycler_help">Tap a row to show its current position. Long press to remove it. This list is a UI example, not a database.</string>
+    <string name="component_add_item">Add one item</string>
+    <string name="component_item_title">Item %1$d</string>
+    <string name="component_item_subtitle">Tap or long press this row</string>
+    <string name="component_item_count">%1$d items</string>
+    <string name="component_item_clicked">Row %1$d: %2$s</string>
+    <string name="component_fragment_title">Fragment demo</string>
+    <string name="component_fragment_host_help">The Activity hosts one Fragment. Rotate after tapping the button.</string>
+    <string name="component_fragment_argument">This message came from the host through Fragment arguments.</string>
+    <string name="component_fragment_clicks">Fragment clicks: %1$d</string>
+    <string name="component_fragment_increment">Increase Fragment count</string>
+    <string name="component_permission_title">CAMERA permission demo</string>
+    <string name="component_permission_explanation">This screen only checks and requests permission. It does not open a camera or take a photo. INTERNET is not a runtime permission.</string>
+    <string name="component_permission_request">Request CAMERA when needed</string>
+    <string name="component_open_settings">Open this app in Settings</string>
+    <string name="component_permission_rationale">This teaching example demonstrates permission handling. Granting is optional; the BMI calculator still works when denied.</string>
+    <string name="component_permission_granted">CAMERA is granted. No photograph has been taken.</string>
+    <string name="component_permission_not_granted">CAMERA is not granted. BMI calculation is still available.</string>
+    <string name="component_permission_denied">Permission was denied or cancelled. If another request shows no dialog, you may enable it in Settings.</string>
+</resources>

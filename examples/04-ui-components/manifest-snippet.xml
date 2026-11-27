@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MERGE these child nodes into your existing Manifest. Do NOT replace its launcher. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outside application: needed only for the CAMERA permission example. -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera.any" android:required="false" />
+    <application>
+        <!-- Inside your existing application element. Do not register ExampleFragment. -->
+        <activity android:name=".ComponentsDemoActivity" android:exported="false" />
+        <activity android:name=".RecyclerDemoActivity" android:exported="false" />
+        <activity android:name=".FragmentDemoActivity" android:exported="false" />
+        <activity android:name=".RuntimePermissionExample" android:exported="false" />
+        <service android:name=".SimpleStartedService" android:exported="false" />
+        <receiver android:name=".SimpleBroadcastReceiver" android:exported="false" />
+    </application>
+</manifest>

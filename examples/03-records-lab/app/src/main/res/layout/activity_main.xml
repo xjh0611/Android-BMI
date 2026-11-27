@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/intro" android:paddingBottom="8dp" />
+        <EditText android:id="@+id/ownerET" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="@string/owner_hint"
+            android:inputType="text" android:singleLine="true" android:saveEnabled="false" />
+        <Button android:id="@+id/monthButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="@string/choose_month" />
+        <EditText android:id="@+id/keywordET" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="@string/search_hint"
+            android:inputType="text" android:singleLine="true" android:saveEnabled="false" />
+        <Spinner android:id="@+id/sortSpinner" android:layout_width="match_parent"
+            android:layout_height="48dp" android:entries="@array/sort_options"
+            android:saveEnabled="false" />
+        <Button android:id="@+id/searchButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="@string/query" />
+        <TextView android:id="@+id/summaryView" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textSize="17sp"
+            android:textStyle="bold" android:paddingTop="8dp" android:paddingBottom="8dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/chart_help" />
+        <com.example.myapplication.records.DailyChartView
+            android:id="@+id/dailyChart" android:layout_width="match_parent"
+            android:layout_height="220dp" android:contentDescription="@string/chart_help" />
+        <Button android:id="@+id/dateButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="@string/choose_date" />
+        <EditText android:id="@+id/titleET" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="@string/title_hint"
+            android:inputType="text" android:singleLine="true" android:saveEnabled="false" />
+        <EditText android:id="@+id/amountET" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="@string/amount_hint"
+            android:inputType="numberDecimal" android:singleLine="true" android:saveEnabled="false" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button android:id="@+id/saveButton" android:layout_width="0dp"
+                android:layout_weight="1" android:layout_height="wrap_content"
+                android:text="@string/add_record" />
+            <Button android:id="@+id/cancelButton" android:layout_width="0dp"
+                android:layout_weight="1" android:layout_height="wrap_content"
+                android:text="@string/cancel_edit" />
+        </LinearLayout>
+        <TextView android:id="@+id/statusView" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="@string/list_help"
+            android:paddingTop="8dp" android:paddingBottom="8dp" />
+        <ListView android:id="@+id/recordsList" android:layout_width="match_parent"
+            android:layout_height="320dp" />
+        <Button android:id="@+id/demoButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="@string/load_demo" />
+    </LinearLayout>
+</ScrollView>

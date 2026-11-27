@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">记录练习</string>
+    <string name="intro">练习：多用户、SQLite 增删改查、日期、筛选、排序和每日趋势图。</string>
+    <string name="owner_hint">用户名称（例如 user1）</string>
+    <string name="search_hint">搜索标题（留空显示全部）</string>
+    <string name="query">加载用户／应用筛选</string>
+    <string name="choose_month">选择月份（选择哪一天都可以）</string>
+    <string name="choose_date">选择记录日期</string>
+    <string name="month_label">查看月份：%1$s</string>
+    <string name="date_label">记录日期：%1$s</string>
+    <string name="title_hint">标题，例如午餐</string>
+    <string name="amount_hint">金额，例如 25.50</string>
+    <string name="add_record">新增记录</string>
+    <string name="update_record">保存修改</string>
+    <string name="cancel_edit">清空／取消编辑</string>
+    <string name="edit_record">编辑</string>
+    <string name="delete_record">删除</string>
+    <string name="delete_confirm">删除这条记录：%1$s？</string>
+    <string name="list_help">点击记录进行编辑；长按记录显示编辑／删除菜单。</string>
+    <string name="chart_help">图表显示当前筛选记录的每日合计；没有记录的日期不代表测量为零。</string>
+    <string name="summary">用户 %1$s | %2$s\n%3$d 条记录 | 合计 %4$s</string>
+    <string name="loading">加载中……</string>
+    <string name="no_records">暂无记录</string>
+    <string name="saved">已保存；如果日期不在当前月份，请切换到对应月份查看。</string>
+    <string name="deleted">已删除</string>
+    <string name="database_error">存储失败，已保留输入。请检查 Logcat 和数据库版本。</string>
+    <string name="owner_required">请输入用户名称。</string>
+    <string name="press_query_first">修改用户名称后，先点击加载用户再保存。</string>
+    <string name="title_required">请输入标题。</string>
+    <string name="amount_invalid">请输入大于零且最多两位小数的金额，数值不能超出整数分范围。</string>
+    <string name="invalid_date">日期无效。</string>
+    <string name="load_demo">打开 DEMO 用户／加入四个示例日期</string>
+    <string name="demo_title">示例数据</string>
+    <string name="demo_message">切换到 DEMO 用户；如果当前月份没有记录，将加入四个明确标注的示例记录，不改动其他用户的数据。</string>
+    <string name="demo_loaded">DEMO 示例记录已准备好。</string>
+    <string name="share_list">以文字分享当前列表</string>
+    <string-array name="sort_options">
+        <item>日期从新到旧</item>
+        <item>金额从大到小</item>
+    </string-array>
+</resources>

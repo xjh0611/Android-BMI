@@ -1,0 +1,16 @@
+reference_file	target_project_path
+app/src/main/java/com/example/myapplication/ComponentsDemoActivity.java	app/src/main/java/com/example/myapplication/ComponentsDemoActivity.java
+app/src/main/java/com/example/myapplication/ExampleFragment.java	app/src/main/java/com/example/myapplication/ExampleFragment.java
+app/src/main/java/com/example/myapplication/FragmentDemoActivity.java	app/src/main/java/com/example/myapplication/FragmentDemoActivity.java
+app/src/main/java/com/example/myapplication/RecyclerDemoActivity.java	app/src/main/java/com/example/myapplication/RecyclerDemoActivity.java
+app/src/main/java/com/example/myapplication/RuntimePermissionExample.java	app/src/main/java/com/example/myapplication/RuntimePermissionExample.java
+app/src/main/java/com/example/myapplication/SimpleBroadcastReceiver.java	app/src/main/java/com/example/myapplication/SimpleBroadcastReceiver.java
+app/src/main/java/com/example/myapplication/SimpleItem.java	app/src/main/java/com/example/myapplication/SimpleItem.java
+app/src/main/java/com/example/myapplication/SimpleItemAdapter.java	app/src/main/java/com/example/myapplication/SimpleItemAdapter.java
+app/src/main/java/com/example/myapplication/SimpleStartedService.java	app/src/main/java/com/example/myapplication/SimpleStartedService.java
+app/src/main/res/layout/activity_fragment_host.xml	app/src/main/res/layout/activity_fragment_host.xml
+app/src/main/res/layout/activity_recycler_example.xml	app/src/main/res/layout/activity_recycler_example.xml
+app/src/main/res/layout/fragment_example.xml	app/src/main/res/layout/fragment_example.xml
+app/src/main/res/layout/row_simple_item.xml	app/src/main/res/layout/row_simple_item.xml
+app/src/main/res/values/components_strings.xml	app/src/main/res/values/components_strings.xml
+manifest-snippet.xml	MERGE into app/src/main/AndroidManifest.xml

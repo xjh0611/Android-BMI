@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.RecordsLab" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#1A6CAC</item>
+        <item name="colorPrimaryDark">#124C7A</item>
+        <item name="colorAccent">#D96535</item>
+    </style>
+</resources>

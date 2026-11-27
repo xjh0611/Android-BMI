@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Records Lab</string>
+    <string name="intro">Practice: multiple users, SQLite CRUD, dates, filtering, sorting and a daily chart.</string>
+    <string name="owner_hint">User name (for example user1)</string>
+    <string name="search_hint">Search title (empty = all)</string>
+    <string name="query">Load user / Apply filter</string>
+    <string name="choose_month">Choose month (day is ignored)</string>
+    <string name="choose_date">Choose record date</string>
+    <string name="month_label">Viewing month: %1$s</string>
+    <string name="date_label">Record date: %1$s</string>
+    <string name="title_hint">Title, for example Lunch</string>
+    <string name="amount_hint">Amount, for example 25.50</string>
+    <string name="add_record">Add record</string>
+    <string name="update_record">Save changes</string>
+    <string name="cancel_edit">Clear / Cancel edit</string>
+    <string name="edit_record">Edit</string>
+    <string name="delete_record">Delete</string>
+    <string name="delete_confirm">Delete this record: %1$s?</string>
+    <string name="list_help">Tap a row to edit. Long press for edit or delete.</string>
+    <string name="chart_help">Daily total of the current filtered records. Missing days are not measurements.</string>
+    <string name="summary">User %1$s | %2$s\n%3$d records | Total %4$s</string>
+    <string name="loading">Loading...</string>
+    <string name="no_records">No records</string>
+    <string name="saved">Saved. Select the record month if it is outside the current view.</string>
+    <string name="deleted">Deleted</string>
+    <string name="database_error">Storage failed. Your typed input is kept; check Logcat and the database version.</string>
+    <string name="owner_required">Enter a user name.</string>
+    <string name="press_query_first">Press Load user before saving under a different user.</string>
+    <string name="title_required">Enter a title.</string>
+    <string name="amount_invalid">Enter a positive amount with at most two decimals, within the integer-cent range.</string>
+    <string name="invalid_date">Invalid date.</string>
+    <string name="load_demo">Open DEMO user / Add four sample dates</string>
+    <string name="demo_title">Sample data</string>
+    <string name="demo_message">Switch to DEMO. If this month is empty, add four clearly labelled sample records. Real users are unchanged.</string>
+    <string name="demo_loaded">DEMO records are ready.</string>
+    <string name="share_list">Share current list as text</string>
+    <string-array name="sort_options">
+        <item>Date, latest first</item>
+        <item>Amount, largest first</item>
+    </string-array>
+</resources>
