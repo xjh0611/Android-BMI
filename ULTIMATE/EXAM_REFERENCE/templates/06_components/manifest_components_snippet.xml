@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copy the child <service> / <receiver> elements into your real <application>. -->
+<application xmlns:android="http://schemas.android.com/apk/res/android">
+    <service
+        android:name=".SimpleStartedService"
+        android:exported="false" />
+
+    <receiver
+        android:name=".SimpleBroadcastReceiver"
+        android:exported="false" />
+</application>
