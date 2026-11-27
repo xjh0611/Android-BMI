@@ -1,0 +1,812 @@
+[
+  {
+    "path": "00_READ_FIRST_考试时先看.md",
+    "bytes": 2960,
+    "sha256": "bc1e7f4ce113584767ed8f8790768e09b07391dac90be3491b01c28a61f3450a"
+  },
+  {
+    "path": "00_终极考试导航_题目一看就知道.md",
+    "bytes": 5413,
+    "sha256": "057cd7c197f590e63932dc075e133713b814025e9edec5fbcaa019942e689a49"
+  },
+  {
+    "path": "01_环境版本与A1基础.md",
+    "bytes": 2496,
+    "sha256": "aebf0b6a798982388318c31a66d382356f36b12311ef1c01a687ba3d75b147d6"
+  },
+  {
+    "path": "02_从零新建Java_XML项目.md",
+    "bytes": 2369,
+    "sha256": "51328e0362150b7245d5b8f0330fcd860bafccdfa876148199199132b8dd3cf5"
+  },
+  {
+    "path": "03_AndroidStudio界面导航.md",
+    "bytes": 2476,
+    "sha256": "5a3f6aa66eedc2fb439d821758fa3f45b9e7aa92959037b9d2ce79e6fdce2500"
+  },
+  {
+    "path": "04_Gradle_Sync_Build_Run_APK.md",
+    "bytes": 2131,
+    "sha256": "648508ea1256b4cf105f41106c0672727ae7782b867b071e3cf127963ccdff39"
+  },
+  {
+    "path": "05_项目结构与文件定位.md",
+    "bytes": 1919,
+    "sha256": "097135fa72b67f46e3ed4ac34c38c3115479b28ae3f04e74ceb3d97880908168"
+  },
+  {
+    "path": "06_Activity生命周期与状态恢复.md",
+    "bytes": 1287,
+    "sha256": "d6cc706e3f3cf43eeefd060f4e4e097b00578b0e79b61f33355fc230a92ee965"
+  },
+  {
+    "path": "07_Intent_Bundle_页面跳转.md",
+    "bytes": 1588,
+    "sha256": "7fb90eb7f951cb9a6f0185ecce782219042c9e45794f75d038c682e7705baf22"
+  },
+  {
+    "path": "08_XML布局与常用控件.md",
+    "bytes": 2190,
+    "sha256": "6b6dc73318fe06c5ed884c81cfe9838292a76c2bde273a1f5772f821a880633c"
+  },
+  {
+    "path": "09_输入校验_Toast_Dialog.md",
+    "bytes": 1654,
+    "sha256": "0cacb57492c2804f525a6cc7a1972fd50e32c99b7fcfb5604cccfba12b20848f"
+  },
+  {
+    "path": "10_中英文多语言.md",
+    "bytes": 1300,
+    "sha256": "4a62b53283fcecadcfcba9d2c4e2658837590eb3f05967d685c38409d3b634bc"
+  },
+  {
+    "path": "11_OptionsMenu_ContextMenu.md",
+    "bytes": 2328,
+    "sha256": "639b7c7826786c8a56da2debb72b6d19c0b0ec6a2d53f1c5f186c0da7511f030"
+  },
+  {
+    "path": "12_横竖屏适配.md",
+    "bytes": 918,
+    "sha256": "b562a933e4678e00538267e2ceb3f2e6e66477c38b872bafe96912d88bc46dd6"
+  },
+  {
+    "path": "13_MVP_MVVM_MVI架构.md",
+    "bytes": 2957,
+    "sha256": "ff1073be96a5a498da6d4b0f2b91aadf5027dc11ca7fd47149ae5f51245f65d9"
+  },
+  {
+    "path": "14_SharedPreferences.md",
+    "bytes": 2199,
+    "sha256": "36f6f7771db9562b0f0da4bd5ccb51cf52aa8613cc8ca5626e093e3eb19bf65c"
+  },
+  {
+    "path": "15_SQLite数据库.md",
+    "bytes": 3601,
+    "sha256": "c38ce76e46d201b870931bfaace6849e7ec21e559e2d7521f13a60ef43e80540"
+  },
+  {
+    "path": "16_ViewModel_LiveData_Repository.md",
+    "bytes": 1969,
+    "sha256": "335bccd936404cd882b7ddc24bec0581ff92976a67a604374bc6fb3729965a1d"
+  },
+  {
+    "path": "17_HTTP_API_JSON_线程.md",
+    "bytes": 2300,
+    "sha256": "dedc184851ef17f9a0d09b92d15822d08fbdcffb65cb278adfa18dae3e1298c0"
+  },
+  {
+    "path": "18_Canvas折线图.md",
+    "bytes": 1542,
+    "sha256": "aa00ce7ad7271de3edf465d768a1d9ea64b266da727bed541ee1ea96df4ccdc1"
+  },
+  {
+    "path": "19_Service_BroadcastReceiver_Fragment.md",
+    "bytes": 1789,
+    "sha256": "658e69ab7835187dfab56c00062ecda1f72c29bdce8aa32d468adc585e282a36"
+  },
+  {
+    "path": "20_常见错误排查.md",
+    "bytes": 3837,
+    "sha256": "3bc9bb3ddb4c9e52f6dd47972493967a55106f1a188f602923f971a363fb0440"
+  },
+  {
+    "path": "21_考试从零到APK全流程.md",
+    "bytes": 2535,
+    "sha256": "50f984f14aa997aabef692deaa4265db76ecc8fa699c4bf352fad31b9bc8b2bc"
+  },
+  {
+    "path": "22_题目关键词映射与组合题.md",
+    "bytes": 2321,
+    "sha256": "70f66eaefff944d7a5021baaf7e90720cf4a3256379628507c4fc970fa0d2f36"
+  },
+  {
+    "path": "23_A2-A5作业知识地图_A1资料说明.md",
+    "bytes": 2137,
+    "sha256": "315d2173ecc7e5207a86c7913d08d326ae10ba50205998db7dd62a6c50563dd9"
+  },
+  {
+    "path": "24_离线考试注意事项.md",
+    "bytes": 1557,
+    "sha256": "21b29700b645b71a94f567a0dea78719fa9391f9d6afd3218c37f09c32236abd"
+  },
+  {
+    "path": "25_一页速查.md",
+    "bytes": 1903,
+    "sha256": "d28886942b1e1d30d91caa788c691107b0b33d31da7abecfbf768ab6ec1be154"
+  },
+  {
+    "path": "26_A5当前工程核验报告.md",
+    "bytes": 2472,
+    "sha256": "de81ccb8a265d9fc857824cfa9e49a4472762ba97ee4efc72fd0cd5fdbc242ee"
+  },
+  {
+    "path": "27_常用控件扩展与日期时间选择.md",
+    "bytes": 3438,
+    "sha256": "41caa8fc3a8bc463ab2f83783632a27fb0be1797ef2b45e2694b2cf560f9b2a5"
+  },
+  {
+    "path": "28_权限_Manifest_测试与调试.md",
+    "bytes": 2932,
+    "sha256": "9870d6812aa37a690bb1e078b6af885c179d3aca38cd0d119511261d764ea6ae"
+  },
+  {
+    "path": "29_考试练习题与快速作答框架.md",
+    "bytes": 2286,
+    "sha256": "7531490a03e39282f5a0a783abf5ab647b084cef9069a0512c1602b200a83bdc"
+  },
+  {
+    "path": "30_MD查看器下载与使用.md",
+    "bytes": 8662,
+    "sha256": "8883c276c66b8fe380a9acd5083d6ef6daca21805e2755f5d81b069229914ab9"
+  },
+  {
+    "path": "31_考试题目拆解与功能决策树.md",
+    "bytes": 3723,
+    "sha256": "cbc7a47c56b2efa97a269cfca16a275ad617e18168f83cb14add537bca2d366c"
+  },
+  {
+    "path": "32_SQL数据库设计与查询速查.md",
+    "bytes": 3356,
+    "sha256": "84e26ae70c57b67d0e0c9305a9d27c199afe40fdd1b1d043f4e3032ffac0197f"
+  },
+  {
+    "path": "33_考试时间分配与最终交付检查.md",
+    "bytes": 2655,
+    "sha256": "b40890c21b56e1054fbaf996f20a9aecb15c8dbb65288a2d063255b3c10eafe4"
+  },
+  {
+    "path": "34_复制模板后的适配检查表.md",
+    "bytes": 2334,
+    "sha256": "af0967b481ea14f719cf970d5084376dc14e39018510224699a7b43cc809440e"
+  },
+  {
+    "path": "35_离线考试依赖缓存与新项目验证.md",
+    "bytes": 2012,
+    "sha256": "76e63535e45465b861b71763c9bdc9c642d487bfa84f99576f2f5f00cf093930"
+  },
+  {
+    "path": "36_常见功能组合配方.md",
+    "bytes": 5077,
+    "sha256": "121e365a527c62929f5482f2e8d954486e46acdec18def8a2732942f95b0c933"
+  },
+  {
+    "path": "37_Android术语速查.md",
+    "bytes": 1878,
+    "sha256": "4f558c62b3f65b21696be036f366b7eb972508fbb9096b34a8f22c7b06350faf"
+  },
+  {
+    "path": "BUILD_AND_OPEN.md",
+    "bytes": 441,
+    "sha256": "716b3cb44f698e9fbf422076cf9dcd29d6175c968733c36a9c3b82f9bcf56155"
+  },
+  {
+    "path": "CODE_INDEX.md",
+    "bytes": 9160,
+    "sha256": "040f3372c41e64c299b7ee5dacabb459413ad84a6c192c57cacf862248bf102c"
+  },
+  {
+    "path": "FINAL_PACKAGE_REPORT.md",
+    "bytes": 1439,
+    "sha256": "baef15f89947deaff4fd30b4880c07c3860ed6d51c7e57974c1437993ff6a4a2"
+  },
+  {
+    "path": "README.md",
+    "bytes": 5454,
+    "sha256": "7b66806860987355c68775ef4cd9bfe13774c4adce717572d7fdb57193bb5fc8"
+  },
+  {
+    "path": "SOURCE_PROVENANCE.md",
+    "bytes": 930,
+    "sha256": "dc0f52d40d08e4cd6fad30ce7edf6b9035037c7552bae8125e2494413d076932"
+  },
+  {
+    "path": "templates/00_gradle/AndroidManifest_A5.xml",
+    "bytes": 1192,
+    "sha256": "0a15cc2434119c86627b80bae2ad2921d34c660aeeffa7a101c2a9d369d185a9"
+  },
+  {
+    "path": "templates/00_gradle/app_build.gradle",
+    "bytes": 1024,
+    "sha256": "21c35adaf600d34dfe8f8aff336a5154ec388c9f5db929d99b1900a6eff28984"
+  },
+  {
+    "path": "templates/00_gradle/app_build.gradle.kts",
+    "bytes": 1087,
+    "sha256": "283f9462b9f78d65d22db922c93e082ba86d475aeaa1560de82f52f78a01d809"
+  },
+  {
+    "path": "templates/00_gradle/gradle-wrapper.properties",
+    "bytes": 200,
+    "sha256": "9d5242a09e47967a9b37fa5564fbd944c14192d49fd2d830a73adfb1d5c379f5"
+  },
+  {
+    "path": "templates/00_gradle/root_build.gradle",
+    "bytes": 130,
+    "sha256": "80601c8d5b62a545a596cce1542b8ecf5fad718e8da85f1ff13046130abd7e15"
+  },
+  {
+    "path": "templates/00_gradle/root_build.gradle.kts",
+    "bytes": 132,
+    "sha256": "d8560f0404b7e414204a7a24fe5040b1dc22964d20561e52085623d959454cbd"
+  },
+  {
+    "path": "templates/00_gradle/settings.gradle",
+    "bytes": 324,
+    "sha256": "967dccff56d35da36e9d23567280bad52229f0994b6dd230ec12770b2f8b674f"
+  },
+  {
+    "path": "templates/00_gradle/settings.gradle.kts",
+    "bytes": 325,
+    "sha256": "fee2f32550030ff99071e111a268a37314d8dd93d58ca74366aba56fa5978b41"
+  },
+  {
+    "path": "templates/01_basic_bmi/A2_original_MainActivity.java",
+    "bytes": 3102,
+    "sha256": "b45220deafee907786738553365fdb2dd3862a4c040b2d584cc11c59447f592a"
+  },
+  {
+    "path": "templates/01_basic_bmi/A2_original_ReportActivity.java",
+    "bytes": 5699,
+    "sha256": "86d4006ed9bd185b326e0fdf64af0a4256b8997e83eac73e3e6643bc6f1a6968"
+  },
+  {
+    "path": "templates/01_basic_bmi/AndroidManifest.xml",
+    "bytes": 754,
+    "sha256": "61ec4ef93531a4db79b46d23a97c857ff63440f5d611f55d404dced61c4bebbf"
+  },
+  {
+    "path": "templates/01_basic_bmi/BmiCalculator.java",
+    "bytes": 3473,
+    "sha256": "633dba12480e5666dee089c4065244238e824bce5fab9560a2af8d6c2f962c1a"
+  },
+  {
+    "path": "templates/01_basic_bmi/MainActivity.java",
+    "bytes": 2402,
+    "sha256": "0f27287dfaf4414c3f66b3edd07b5c16eea36f5e15ac7889a1336960aab577f2"
+  },
+  {
+    "path": "templates/01_basic_bmi/ReportActivity.java",
+    "bytes": 3293,
+    "sha256": "02adef32317da9afd5cd7a3345f590ba25b933bca4858ca6f06f57103119ea60"
+  },
+  {
+    "path": "templates/01_basic_bmi/activity_main.xml",
+    "bytes": 2686,
+    "sha256": "147c3994886ab6e80b3fb80c8383371367e17c91f4c748aebe959e05397e4004"
+  },
+  {
+    "path": "templates/01_basic_bmi/activity_report.xml",
+    "bytes": 1811,
+    "sha256": "4611f46d145ac27a55944d2b9591dd45a634ee0446fe8781ba339f662e795a3b"
+  },
+  {
+    "path": "templates/01_basic_bmi/drawable/bot_fat.png",
+    "bytes": 26333,
+    "sha256": "ab166d856f6e963d0cf8916e4e810cc5fdabf3da599b2ea4740ea412de116b3a"
+  },
+  {
+    "path": "templates/01_basic_bmi/drawable/bot_fit.png",
+    "bytes": 25428,
+    "sha256": "c7b69831b24862f1b09964bae683e14c1498b0486d70e7ac5c5c6d8566fbd6e5"
+  },
+  {
+    "path": "templates/01_basic_bmi/drawable/bot_thin.png",
+    "bytes": 19117,
+    "sha256": "cf05cf542c6924df839e62b17414d0cb639b7f36f2fff1139c77fa3d9f357af8"
+  },
+  {
+    "path": "templates/01_basic_bmi/drawable/icon_128.png",
+    "bytes": 16959,
+    "sha256": "93955a6a9b86516aa2eb46315fd7e4e182b87ce45a51c6bd2bafa6d3aa38ee10"
+  },
+  {
+    "path": "templates/01_basic_bmi/strings.xml",
+    "bytes": 1333,
+    "sha256": "f64a10911b6e200d530986a3888dc6afb76968d196416f96043bf0e76e381de4"
+  },
+  {
+    "path": "templates/01_basic_bmi/strings_zh-rCN.xml",
+    "bytes": 1365,
+    "sha256": "6ab59311b68e1d9b4916fe0914db0df5ca7586b78f424b960129f3595fb33dd5"
+  },
+  {
+    "path": "templates/02_architecture/MVI/BmiIntent.java",
+    "bytes": 640,
+    "sha256": "edad8c3240badba7bb8d0a77c3e5a06cbbb84584f73a1c16711f4e042bb7bba3"
+  },
+  {
+    "path": "templates/02_architecture/MVI/BmiState.java",
+    "bytes": 1103,
+    "sha256": "022ec4e4acbc7aeac0ceb6b7002426ea5c54494658499fe008a95fd25ecef7ad"
+  },
+  {
+    "path": "templates/02_architecture/MVI/BmiStore.java",
+    "bytes": 1349,
+    "sha256": "9efdb046609f721477cfeb207347acdf12e1ca5b2fcf2c425d08aea53459111b"
+  },
+  {
+    "path": "templates/02_architecture/MVI/MainActivity.java",
+    "bytes": 6847,
+    "sha256": "3af31bc00bbf19a94277a2d8e9901b9f463cb51004ef9ba0d094b97817b2a152"
+  },
+  {
+    "path": "templates/02_architecture/MVI/ReportActivity.java",
+    "bytes": 8451,
+    "sha256": "ec58c2c9055b40f013f8fe95a0575cd13334e950e46a363bc0ca22d887165fb8"
+  },
+  {
+    "path": "templates/02_architecture/MVI/model/BmiCalculator.java",
+    "bytes": 3473,
+    "sha256": "633dba12480e5666dee089c4065244238e824bce5fab9560a2af8d6c2f962c1a"
+  },
+  {
+    "path": "templates/02_architecture/MVP/BmiPresenter.java",
+    "bytes": 911,
+    "sha256": "d6aa888460dab5e5dde557432eed685f94f03a0d11a24bf8621f2e551116a3ff"
+  },
+  {
+    "path": "templates/02_architecture/MVP/MainActivity.java",
+    "bytes": 6847,
+    "sha256": "3af31bc00bbf19a94277a2d8e9901b9f463cb51004ef9ba0d094b97817b2a152"
+  },
+  {
+    "path": "templates/02_architecture/MVP/ReportActivity.java",
+    "bytes": 6754,
+    "sha256": "0f5b28badba0451fca4a78d97c675bfaf0354350a2eb0a3e8382ebf70c1ff7cf"
+  },
+  {
+    "path": "templates/02_architecture/MVP/model/BmiCalculator.java",
+    "bytes": 3473,
+    "sha256": "633dba12480e5666dee089c4065244238e824bce5fab9560a2af8d6c2f962c1a"
+  },
+  {
+    "path": "templates/02_architecture/MVVM/BmiViewModel.java",
+    "bytes": 2042,
+    "sha256": "4d4cb7b773ea3ed373bef6d6e73c134642afcb22eb7c11eae7c8916257115ef0"
+  },
+  {
+    "path": "templates/02_architecture/MVVM/MainActivity.java",
+    "bytes": 6847,
+    "sha256": "3af31bc00bbf19a94277a2d8e9901b9f463cb51004ef9ba0d094b97817b2a152"
+  },
+  {
+    "path": "templates/02_architecture/MVVM/ReportActivity.java",
+    "bytes": 7466,
+    "sha256": "1bd6d4bd487cf06280ee53a2946b5df5f8abbea35d10cbee91279324ae7ea4b8"
+  },
+  {
+    "path": "templates/02_architecture/MVVM/model/BmiCalculator.java",
+    "bytes": 3473,
+    "sha256": "633dba12480e5666dee089c4065244238e824bce5fab9560a2af8d6c2f962c1a"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/AndroidManifest_A3.xml",
+    "bytes": 1297,
+    "sha256": "b820a5a7c8990c1f661e514b92aefd50d250fb667f729784ae7722e1a9376a3d"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/drawable/bot_fat.png",
+    "bytes": 26333,
+    "sha256": "ab166d856f6e963d0cf8916e4e810cc5fdabf3da599b2ea4740ea412de116b3a"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/drawable/bot_fit.png",
+    "bytes": 25428,
+    "sha256": "c7b69831b24862f1b09964bae683e14c1498b0486d70e7ac5c5c6d8566fbd6e5"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/drawable/bot_thin.png",
+    "bytes": 19117,
+    "sha256": "cf05cf542c6924df839e62b17414d0cb639b7f36f2fff1139c77fa3d9f357af8"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/drawable/ic_launcher_background.xml",
+    "bytes": 5606,
+    "sha256": "ed423c73a6f40a4d2909f0901e60527b3a807cd59e1b5593bcaae1808b1c6321"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/drawable/icon_128.png",
+    "bytes": 16959,
+    "sha256": "93955a6a9b86516aa2eb46315fd7e4e182b87ce45a51c6bd2bafa6d3aa38ee10"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/drawable-v24/ic_launcher_foreground.xml",
+    "bytes": 1702,
+    "sha256": "01d1a6a6c1234eb7fe270d097eb283d72b9c95ae5118886f1b6573aad280f1f7"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/layout/activity_main.xml",
+    "bytes": 3055,
+    "sha256": "93d9539c90732bb4e195c7abba30d219329f0f28023bd0aeeb960a1213f6e623"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/layout/activity_report.xml",
+    "bytes": 1949,
+    "sha256": "9134b759ce5d3e6ee4258942ae22b9541e44e282a1d3cbf43390f28fc8c91b38"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/layout-land/activity_main.xml",
+    "bytes": 6679,
+    "sha256": "c475b8b4d141bf2827aafb7e500ecfd51ece47704229f5660af7cc69c375ea92"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/layout-land/activity_report.xml",
+    "bytes": 3335,
+    "sha256": "fea9518dbba3b458b3bd085a16b96b722575c8758ad090fb6343b5ff47ad7293"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/menu/context_menu.xml",
+    "bytes": 329,
+    "sha256": "c2d6d17f622331b7226e38bf13043b133a3e2bc2aa09e8ffe4f6ab6de30727d6"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/menu/options_menu.xml",
+    "bytes": 534,
+    "sha256": "afd9624ec281038c6e9555ea88477cf32e991c421497bebcfaaf626f16279ed4"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/mipmap-anydpi-v26/ic_launcher.xml",
+    "bytes": 272,
+    "sha256": "993b38e238eaf485eca875727e0a128293d612a52e20ea8e2ef84a15493bb06e"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/mipmap-anydpi-v26/ic_launcher_round.xml",
+    "bytes": 272,
+    "sha256": "993b38e238eaf485eca875727e0a128293d612a52e20ea8e2ef84a15493bb06e"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/mipmap-hdpi/ic_launcher.webp",
+    "bytes": 1404,
+    "sha256": "dd00996198640ed28fbc09cdcd7a3807cf8707f3eb255b659634da3ca6a6ff01"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/mipmap-hdpi/ic_launcher_round.webp",
+    "bytes": 2898,
+    "sha256": "1ed73f5341a69d3b41c7e02e126803f50cc8c3284adf4bbb737f0c93577aef07"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/mipmap-mdpi/ic_launcher.webp",
+    "bytes": 982,
+    "sha256": "846219e6f72fe9a6c104ca8919cbee36a101e7d2ff8da9da67b689a5888f060d"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/mipmap-mdpi/ic_launcher_round.webp",
+    "bytes": 1772,
+    "sha256": "4e2c58b91de01130e6479e00cbbaaf6e77cd961dd2c8e303cf13cd077fa92632"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/mipmap-xhdpi/ic_launcher.webp",
+    "bytes": 1900,
+    "sha256": "398340dad816fc9a6338cb151a8cf1e45b926f9bfb70628b24c4bd2523cc94d4"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/mipmap-xhdpi/ic_launcher_round.webp",
+    "bytes": 3918,
+    "sha256": "91b490aef86574901137f0a252272e1f1add99c1ad709e0696ed68929b88d261"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/mipmap-xxhdpi/ic_launcher.webp",
+    "bytes": 2884,
+    "sha256": "58ae87fa0c5b5d1562d27fd648d2c061553fe20e3ed570bde588162d01ea7a27"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/mipmap-xxhdpi/ic_launcher_round.webp",
+    "bytes": 5914,
+    "sha256": "3009fad079f5772f30ecd767f98924367fbe0f81c30048d672d4fda2d5ca7d12"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/mipmap-xxxhdpi/ic_launcher.webp",
+    "bytes": 3844,
+    "sha256": "f98fef5bc3bfe5b65692c40ad1cbae2bec4faf9f1b249c397626740db71b62d8"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/mipmap-xxxhdpi/ic_launcher_round.webp",
+    "bytes": 7778,
+    "sha256": "5faf033745c8c882c43bb1b372d4e4a5890caec63d9892a2e756c954108b85dc"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/values/colors.xml",
+    "bytes": 378,
+    "sha256": "b5626527d503417f0d8e5b1e08f338de7b31173bf0e122815f03e64932adbd88"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/values/strings.xml",
+    "bytes": 2007,
+    "sha256": "0cde993ed7231603e7a636efa14a3a0a648b537e7837fe27201d70b1a446a1e0"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/values/themes.xml",
+    "bytes": 805,
+    "sha256": "b4dd213b22bddaeca19b2b113cb0b95172ac194534c1194c1524b02883b948fe"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/values-night/themes.xml",
+    "bytes": 805,
+    "sha256": "c55ab4f8c72a6eabe64bd645e25665f7cd805a131af99816a78bfba4decd61f8"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/values-zh-rCN/strings.xml",
+    "bytes": 2091,
+    "sha256": "6247d2e2ff98fddb477f6d30ee3dbc14cad6de0c4901dabc624439f764c364ee"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/xml/backup_rules.xml",
+    "bytes": 478,
+    "sha256": "9f7e4c84c8fd2c81478d15962383f47cc6ff55d62abcd40c8ffa6fc08a8c35b7"
+  },
+  {
+    "path": "templates/02_architecture/shared_resources/xml/data_extraction_rules.xml",
+    "bytes": 551,
+    "sha256": "cb1fc47ab4a984530ed60e0e6ee638929c3038290e7e7e0b4b03a3a30fbe7381"
+  },
+  {
+    "path": "templates/03_ui/LocaleHelper.java",
+    "bytes": 1191,
+    "sha256": "021c8005f3f82419e48d53fd080b00d534831cebc0f22fcce1ce1ceed4e59c06"
+  },
+  {
+    "path": "templates/03_ui/activity_main.xml",
+    "bytes": 3313,
+    "sha256": "d5b2f86434346283471284dbacd238fd2ff7c8159d3359b3a9be541eee886e44"
+  },
+  {
+    "path": "templates/03_ui/activity_main_land.xml",
+    "bytes": 6765,
+    "sha256": "b57bc4c8405a35fc46688844254592aa0f0c9279602aae7f614e233fb477434a"
+  },
+  {
+    "path": "templates/03_ui/activity_report.xml",
+    "bytes": 4113,
+    "sha256": "7e1b251c6c1861d0e90942c8c7e37c792c53cd6ba53c4e7b932b17aeca754558"
+  },
+  {
+    "path": "templates/03_ui/activity_report_land.xml",
+    "bytes": 4110,
+    "sha256": "2721ae04162c0f68267ed38755f7bc1dee7719f4ba1319b55fc46ab892cbd427"
+  },
+  {
+    "path": "templates/03_ui/context_menu.xml",
+    "bytes": 329,
+    "sha256": "c2d6d17f622331b7226e38bf13043b133a3e2bc2aa09e8ffe4f6ab6de30727d6"
+  },
+  {
+    "path": "templates/03_ui/full_resources/drawable/bot_fat.png",
+    "bytes": 26333,
+    "sha256": "ab166d856f6e963d0cf8916e4e810cc5fdabf3da599b2ea4740ea412de116b3a"
+  },
+  {
+    "path": "templates/03_ui/full_resources/drawable/bot_fit.png",
+    "bytes": 25428,
+    "sha256": "c7b69831b24862f1b09964bae683e14c1498b0486d70e7ac5c5c6d8566fbd6e5"
+  },
+  {
+    "path": "templates/03_ui/full_resources/drawable/bot_thin.png",
+    "bytes": 19117,
+    "sha256": "cf05cf542c6924df839e62b17414d0cb639b7f36f2fff1139c77fa3d9f357af8"
+  },
+  {
+    "path": "templates/03_ui/full_resources/drawable/ic_launcher_background.xml",
+    "bytes": 5606,
+    "sha256": "ed423c73a6f40a4d2909f0901e60527b3a807cd59e1b5593bcaae1808b1c6321"
+  },
+  {
+    "path": "templates/03_ui/full_resources/drawable/icon_128.png",
+    "bytes": 16959,
+    "sha256": "93955a6a9b86516aa2eb46315fd7e4e182b87ce45a51c6bd2bafa6d3aa38ee10"
+  },
+  {
+    "path": "templates/03_ui/full_resources/drawable-v24/ic_launcher_foreground.xml",
+    "bytes": 1702,
+    "sha256": "01d1a6a6c1234eb7fe270d097eb283d72b9c95ae5118886f1b6573aad280f1f7"
+  },
+  {
+    "path": "templates/03_ui/full_resources/values/colors.xml",
+    "bytes": 378,
+    "sha256": "b5626527d503417f0d8e5b1e08f338de7b31173bf0e122815f03e64932adbd88"
+  },
+  {
+    "path": "templates/03_ui/full_resources/values/strings.xml",
+    "bytes": 3965,
+    "sha256": "05d6a72a4405bac67fca2bb28902fcc0e032a07151bdfb9164e7e317aaa41173"
+  },
+  {
+    "path": "templates/03_ui/full_resources/values/themes.xml",
+    "bytes": 805,
+    "sha256": "b4dd213b22bddaeca19b2b113cb0b95172ac194534c1194c1524b02883b948fe"
+  },
+  {
+    "path": "templates/03_ui/full_resources/values-night/themes.xml",
+    "bytes": 805,
+    "sha256": "c55ab4f8c72a6eabe64bd645e25665f7cd805a131af99816a78bfba4decd61f8"
+  },
+  {
+    "path": "templates/03_ui/full_resources/values-zh-rCN/strings.xml",
+    "bytes": 3950,
+    "sha256": "5ab9ae5e3ef06ab88decdd966906767bd387c31bd30637d37bfa58c5bb9fc4f5"
+  },
+  {
+    "path": "templates/03_ui/full_resources/xml/backup_rules.xml",
+    "bytes": 478,
+    "sha256": "9f7e4c84c8fd2c81478d15962383f47cc6ff55d62abcd40c8ffa6fc08a8c35b7"
+  },
+  {
+    "path": "templates/03_ui/full_resources/xml/data_extraction_rules.xml",
+    "bytes": 551,
+    "sha256": "cb1fc47ab4a984530ed60e0e6ee638929c3038290e7e7e0b4b03a3a30fbe7381"
+  },
+  {
+    "path": "templates/03_ui/options_menu.xml",
+    "bytes": 534,
+    "sha256": "afd9624ec281038c6e9555ea88477cf32e991c421497bebcfaaf626f16279ed4"
+  },
+  {
+    "path": "templates/03_ui/strings.xml",
+    "bytes": 3965,
+    "sha256": "05d6a72a4405bac67fca2bb28902fcc0e032a07151bdfb9164e7e317aaa41173"
+  },
+  {
+    "path": "templates/03_ui/strings_zh-rCN.xml",
+    "bytes": 3950,
+    "sha256": "5ab9ae5e3ef06ab88decdd966906767bd387c31bd30637d37bfa58c5bb9fc4f5"
+  },
+  {
+    "path": "templates/04_storage/BmiHistoryDbHelper.java",
+    "bytes": 5387,
+    "sha256": "0d40c42e2143b9b5c630270d88c8552ad63a2233079c8344f1aba4069d99476c"
+  },
+  {
+    "path": "templates/04_storage/BmiHistoryRepository.java",
+    "bytes": 820,
+    "sha256": "dcf5df7e511c6b3728c68269abeddf194de3b8bf78d1f4f965c7a25564a01f35"
+  },
+  {
+    "path": "templates/04_storage/BmiRecord.java",
+    "bytes": 623,
+    "sha256": "f7e00e645d4ea9b3c8940b3fac685e3bf507816d3d4313a39ebaa8d7c8445855"
+  },
+  {
+    "path": "templates/04_storage/BmiTrendChartView.java",
+    "bytes": 4979,
+    "sha256": "4b879b9ced974d4162405dbabbd60877ab0ecc10d5e336a5c7e0d36b2d962b84"
+  },
+  {
+    "path": "templates/04_storage/HistoryActivity.java",
+    "bytes": 3407,
+    "sha256": "5d9d23e9be2f9f0ffdf221d0845caf5d8503c3703e8910fa04419667b9f9a1fd"
+  },
+  {
+    "path": "templates/04_storage/HistoryViewModel.java",
+    "bytes": 1877,
+    "sha256": "f57b99049455adabd53aca43cd10f2b1b2b049487f28272413f15e3d350adaf6"
+  },
+  {
+    "path": "templates/04_storage/MainActivity_A5.java",
+    "bytes": 5983,
+    "sha256": "c8774e4635fca660c54cf9c5ff7fac55cb800581b64c841203bca0791dbe5d49"
+  },
+  {
+    "path": "templates/04_storage/ReportActivity_A5.java",
+    "bytes": 9515,
+    "sha256": "5ddf8c3e065955910e714945e04a55fe85319be17b85a17b9173adffd555a5bb"
+  },
+  {
+    "path": "templates/04_storage/SimpleDailyDbHelper.java",
+    "bytes": 2855,
+    "sha256": "b7cca6aa19a9d2fbda6ebbbf83707ebdfb46a16871e27e97a5867b8be0f084fd"
+  },
+  {
+    "path": "templates/04_storage/SimpleDailyRecord.java",
+    "bytes": 334,
+    "sha256": "6308da3b8d51f847446c191c1ca2437d032849abc51b20572f615f5d089285e4"
+  },
+  {
+    "path": "templates/04_storage/SimpleLineChartView.java",
+    "bytes": 2607,
+    "sha256": "f3f104ad72130d03a8835515310b87ab78d1df757bfdfe8d09c12a18317b9b48"
+  },
+  {
+    "path": "templates/04_storage/UserPreferencesRepository.java",
+    "bytes": 1648,
+    "sha256": "46f7433032751fcf9d76aa40a2d14ab6ff136491d1eaa6bb89ec921a72e003d6"
+  },
+  {
+    "path": "templates/04_storage/activity_history.xml",
+    "bytes": 2732,
+    "sha256": "fd6c17dbeb642b79cfe7dec076b9e3313debcad928d2892e712e672809a1eb9f"
+  },
+  {
+    "path": "templates/05_ai/AiRepository.java",
+    "bytes": 5486,
+    "sha256": "0cac2f81db8305b427d6135e5cc0616e766065868dcba2d987a2493012e4f5a4"
+  },
+  {
+    "path": "templates/05_ai/BmiViewModel_A4_A5.java",
+    "bytes": 2960,
+    "sha256": "d6ba2352fe2c3b61186912abe70878997fb6969337a8cbb0f2e720c27f3cf5c9"
+  },
+  {
+    "path": "templates/05_ai/MockAdviceRepository.java",
+    "bytes": 1450,
+    "sha256": "d6e8cf0e7efb8520318f83d1b48f182bccc44041d2f60c46c9b28a7da79fe0a1"
+  },
+  {
+    "path": "templates/06_components/ExampleFragment.java",
+    "bytes": 980,
+    "sha256": "8383a0adc08624201371dd2fab806daf34ec10ea5b8ebef20b5130ebc136fd3f"
+  },
+  {
+    "path": "templates/06_components/RuntimePermissionExample.java",
+    "bytes": 1974,
+    "sha256": "2cf2b1d76bb6cc1246001e17071c179ac1fe3c46aabf91cea7ee0ee4f4a71a1c"
+  },
+  {
+    "path": "templates/06_components/SimpleBroadcastReceiver.java",
+    "bytes": 463,
+    "sha256": "2cdc5581fc004813586a3e771391a6d063e567e947199de04cfd1ce4707d275f"
+  },
+  {
+    "path": "templates/06_components/SimpleStartedService.java",
+    "bytes": 928,
+    "sha256": "ebc209ff0da4606ac5782202dcea02702065bf587ca2d125e2d6337a15ce09d8"
+  },
+  {
+    "path": "templates/06_components/activity_fragment_host.xml",
+    "bytes": 235,
+    "sha256": "c45e4469e27b16811abd506b55976bf56835741a4d0eddee49b1ea6779ce2d09"
+  },
+  {
+    "path": "templates/06_components/fragment_example.xml",
+    "bytes": 445,
+    "sha256": "318c7784cc87d79a37bee208fc63eec9be9761ef52d10c309eb3c2df775331fb"
+  },
+  {
+    "path": "templates/06_components/manifest_components_snippet.xml",
+    "bytes": 406,
+    "sha256": "1f5950ac34eeb4adf32ec53011ccd6d04085b1090375078036cb6db30273e9cc"
+  },
+  {
+    "path": "templates/07_testing/BmiCalculatorTest.java",
+    "bytes": 781,
+    "sha256": "cb61b76e78bdeac4226e065f30bbd5169b1ae1f1601225f93abda1636e538c3a"
+  },
+  {
+    "path": "templates/08_widgets/SimpleItem.java",
+    "bytes": 248,
+    "sha256": "115955e91c07e59a3bdde67ac351af0bc402e5cd6ed1fe3bcc6c05497bd8f39f"
+  },
+  {
+    "path": "templates/08_widgets/SimpleItemAdapter.java",
+    "bytes": 1933,
+    "sha256": "453233873b56c444ce438a40af95bd77aaf87ca4c33e44e5985098f7c10fac2a"
+  },
+  {
+    "path": "templates/08_widgets/activity_recycler_example.xml",
+    "bytes": 264,
+    "sha256": "37daab41c5cd89f52b5ffe6cb82ec210e500379872be06f8c0ff5f6c5454a11b"
+  },
+  {
+    "path": "templates/08_widgets/row_simple_item.xml",
+    "bytes": 695,
+    "sha256": "c2c2ae96d92f4f6536b13e39b704f5082be433423f74e11af1384731ab9681d6"
+  }
+]

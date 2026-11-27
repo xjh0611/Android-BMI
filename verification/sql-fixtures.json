@@ -1,0 +1,17 @@
+{
+  "records": {
+    "source": "examples/03-records-lab/app/src/main/java/com/example/myapplication/records/RecordsDb.java",
+    "sha256": "ba7c64d8a890094c27fa59f394f532d134b209a96a2a739544656a896c57988a",
+    "create_sql": "CREATE TABLE records (_id INTEGER PRIMARY KEY AUTOINCREMENT,owner TEXT NOT NULL,day TEXT NOT NULL,title TEXT NOT NULL,amount_cents INTEGER NOT NULL CHECK(amount_cents > 0))"
+  },
+  "bmi": {
+    "source": "examples/02-enhanced/app/src/main/java/com/example/myapplication/history/BmiHistoryDbHelper.java",
+    "sha256": "40f99c480ed74e8bd8b3a8efe317bbc152b985a37776a5ae258299c5c1db7a97",
+    "create_sql": "CREATE TABLE bmi_records (record_date TEXT PRIMARY KEY, bmi REAL NOT NULL, age INTEGER NOT NULL, gender TEXT NOT NULL, height_cm REAL NOT NULL, weight_kg REAL NOT NULL, is_demo INTEGER NOT NULL DEFAULT 0)"
+  },
+  "user_daily": {
+    "source": "examples/05-sql-patterns/UserDailyDb.java",
+    "sha256": "45a66b668f6b645c38bfe38a3a0595c8909b14c8f17f2c0ace69a7ff7414f719",
+    "create_sql": "CREATE TABLE daily_values (user_id TEXT NOT NULL, record_date TEXT NOT NULL,value REAL NOT NULL, PRIMARY KEY(user_id, record_date))"
+  }
+}

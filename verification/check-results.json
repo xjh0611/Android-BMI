@@ -1,0 +1,55 @@
+{
+  "ultimate_preserved_files": 162,
+  "new_xml_parsed": 36,
+  "new_documents_checked": 31,
+  "relative_links_checked": 1026,
+  "credential_pattern_hits": 0,
+  "errors": [],
+  "scope": "Static reference checks only; not an Android build.",
+  "sql_semantics": {
+    "passed": 15,
+    "checks": [
+      "Same day allows two independent records",
+      "Integer-cent sum is 33.50",
+      "User filter isolates users",
+      "Wrong owner cannot update another user's record",
+      "Editing changes the original ID, not the row count",
+      "Month query excludes both adjacent months",
+      "LIKE wildcard characters are matched literally",
+      "Search input is bound as data",
+      "Delete targets the selected stable ID",
+      "Four demo dates in one calendar month",
+      "A failed transaction does not leave its earlier insertion",
+      "Single-user daily BMI keeps the latest value",
+      "Composite daily key keeps both users",
+      "Composite-key save updates the chosen user's value",
+      "Updating one user leaves the other user's daily value unchanged"
+    ],
+    "scope": "Desktop SQLite semantics; not Android integration."
+  },
+  "logic_tests": [
+    {
+      "example": "01-basic",
+      "result": "PASS: 27 model assertions",
+      "scope": "Java logic only; not an Android build"
+    },
+    {
+      "example": "02-enhanced",
+      "result": "PASS: 27 model assertions",
+      "scope": "Java logic only; not an Android build"
+    },
+    {
+      "example": "03-records-lab",
+      "result": "PASS: 15 money assertions",
+      "scope": "Java logic only; not an Android build"
+    }
+  ],
+  "java_syntax": {
+    "java_files": 36,
+    "errors": 0,
+    "method": "JDK JavacTask.parse, source 8, no Android type linking"
+  },
+  "date": "2026-11-27",
+  "android_build_executed": false,
+  "emulator_executed": false
+}
