@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BMI 计算器</string>
+    <string name="bmi_age">年龄</string>
+    <string name="bmi_gender">性别</string>
+    <string name="bmi_height">身高（厘米）</string>
+    <string name="bmi_weight">体重（公斤）</string>
+    <string name="bmi_btn">计算 BMI</string>
+    <string name="bmi_warning">请输入所有信息。</string>
+    <string name="invalid_number">请输入有效数字。</string>
+    <string name="invalid_range">输入超出有效范围。</string>
+    <string name="gender_male">男</string>
+    <string name="gender_female">女</string>
+    <string-array name="gender_options">
+        <item>@string/gender_male</item>
+        <item>@string/gender_female</item>
+    </string-array>
+    <string name="report_information">年龄：%1$d\n性别：%2$s</string>
+    <string name="report_bmi">您的 BMI 数值为 %1$s</string>
+    <string name="advice_light">您的体重偏轻。</string>
+    <string name="advice_average">您的体重在正常范围内。</string>
+    <string name="advice_heavy">您的体重偏重。</string>
+    <string name="advice_obese">您的体重属于肥胖范围。</string>
+    <string name="warning_severe_underweight">严重体重不足</string>
+    <string name="warning_severe_overweight">严重超重</string>
+</resources>
